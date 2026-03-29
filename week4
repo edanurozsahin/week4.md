@@ -1,0 +1,17 @@
+
+## **Dosya Sistemleri ve Depolama Mantığı**
+
+Bilgisayarlarda verilerin saklanması ve düzenlenmesi belirli sistemler sayesinde gerçekleşir. Bu sistemlere **dosya sistemi** denir. Dosya sistemleri, disk üzerindeki verilerin nasıl organize edileceğini, nasıl saklanacağını ve gerektiğinde nasıl erişileceğini belirler.
+
+Günümüzde yaygın olarak kullanılan dosya sistemleri arasında **NTFS, ext4 ve APFS** bulunmaktadır.
+NTFS, Windows işletim sistemlerinde kullanılan bir dosya sistemidir ve güvenlik, büyük dosya desteği gibi özellikler sunar.
+ext4, Linux sistemlerinde yaygın olarak kullanılır ve hızlı, kararlı bir yapıya sahiptir.
+APFS ise Apple tarafından geliştirilmiş olup macOS ve iOS cihazlarda kullanılır ve özellikle SSD diskler için optimize edilmiştir.
+
+Depolama mantığının temelinde ise **blok yapısı** bulunur. Disk üzerindeki veriler doğrudan tek parça halinde değil, küçük parçalara bölünerek saklanır. Bu parçalara **blok** adı verilir. Her dosya, boyutuna göre bir veya birden fazla blokta tutulur. Örneğin küçük bir dosya tek blokta saklanabilirken, daha büyük dosyalar birden fazla bloğa dağıtılır. Bu yapı, verilerin daha düzenli ve hızlı erişilebilir olmasını sağlar.
+
+Bilgisayarlarda kullanılan depolama birimleri genel olarak **HDD ve SSD** olmak üzere ikiye ayrılır.
+HDD (Hard Disk Drive), mekanik bir yapıya sahiptir. İçerisinde dönen diskler ve bu diskler üzerinde hareket eden bir okuma-yazma kafası bulunur. Verilere erişim bu fiziksel hareketle sağlandığı için diğer sistemlere göre daha yavaştır.
+SSD (Solid State Drive) ise elektronik bir yapıya sahiptir ve verileri flash bellek üzerinde saklar. Hareketli parça içermediği için daha hızlı, sessiz ve dayanıklıdır.
+
+Sonuç olarak, dosya sistemleri verilerin düzenli bir şekilde saklanmasını sağlarken, blok yapısı bu verilerin parçalı ve organize biçimde tutulmasına yardımcı olur. HDD ve SSD ise bu verilerin fiziksel olarak nasıl saklandığını belirleyen depolama teknolojileridir.
